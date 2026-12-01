@@ -1,4 +1,4 @@
-# 📊 AI-Powered Sales Data Analysis Dashboard
+# 📊 Sales Data Analysis Dashboard
 
 An interactive sales analytics dashboard built using Python, Pandas, Plotly, and Streamlit. The application allows users to upload sales datasets, filter data, analyze business performance, visualize trends, and generate automated business insights.
 
